@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">calcular_gorgeta</string>
+    <string name="total_da_conta">Total da Conta</string>
+    <string name="total">Total</string>
+    <string name="_10">10%</string>
+    <string name="_15">15%</string>
+    <string name="_0_00">0.00</string>
+</resources>
